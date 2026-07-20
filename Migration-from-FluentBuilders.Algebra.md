@@ -16,16 +16,16 @@ dotnet add package MarcusMedina.Maths.Algebra
 using MarcusMedina.Fluent.Maths.Algebra.Builders;
 using MarcusMedina.Fluent.Maths.Algebra.Extensions;
 using MarcusMedina.Fluent.Maths.Algebra.Parsers;
-using MarcusMedina.Fluent.Maths.Algebra.Solvers;
+using MarcusMedina.Fluent.Maths.Algebra.Evaluators;
 
 // After
 using MarcusMedina.Maths.Algebra.Builders;
 using MarcusMedina.Maths.Algebra.Extensions;
 using MarcusMedina.Maths.Algebra.Parsers;
-using MarcusMedina.Maths.Algebra.Solvers;
+using MarcusMedina.Maths.Algebra.Evaluators;
 ```
 
-All classes, methods, and behavior are identical.
+All classes, methods, and behavior are identical — just the root namespace changed. Note: there is no `Solvers` namespace in this package (see [[Equation Solver]] for what's actually available).
 
 ## Version history
 

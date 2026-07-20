@@ -39,11 +39,14 @@ var expr = AlgebraParser.Parse("3*x^2 + sin(x) - 1");
 Console.WriteLine(expr.Evaluate("x", Math.PI));
 ```
 
-## Differentiate
+## Evaluate over a range
 
 ```csharp
-var f = AlgebraParser.Parse("x^3 + 2*x");
-var df = f.Differentiate("x");   // 3*x^2 + 2
+using MarcusMedina.Maths.Algebra.Evaluators;
+
+var f = AlgebraParser.Parse("x^2");
+IEnumerable<double> values = f.EvaluateRange(variable: "x", start: 0, end: 4, steps: 5);
+// 0, 1, 4, 9, 16
 ```
 
 ## LaTeX export
@@ -53,9 +56,11 @@ var expr = Algebra.X.Add(1).Power(2);
 Console.WriteLine(expr.ToLaTeX());  // (x + 1)^{2}
 ```
 
-## Built-in constants
+## Other variables
+
+`Algebra.X`, `Algebra.Y` and `Algebra.Z` are the built-in shorthand variables. For anything else, use `Algebra.Var(name)`:
 
 ```csharp
-Algebra.Pi   // π ≈ 3.14159…
-Algebra.E    // e ≈ 2.71828…
+var theta = Algebra.Var("theta");
+var expr  = theta.Sin();  // sin(theta) — see the API Reference for math-function extensions
 ```

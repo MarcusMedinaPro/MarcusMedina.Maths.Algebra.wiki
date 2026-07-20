@@ -30,11 +30,11 @@ dotnet add package MarcusMedina.Maths.Algebra
 ```csharp
 using MarcusMedina.Maths.Algebra.Builders;
 using MarcusMedina.Maths.Algebra.Extensions;
+using MarcusMedina.Maths.Algebra.Evaluators;
 
 var expr = Algebra.X.Square().Add(Algebra.X.Multiply(3)).Subtract(7);
 Console.WriteLine(expr);                   // (x^2 + 3*x) - 7
 Console.WriteLine(expr.Evaluate("x", 2)); // -5
-Console.WriteLine(expr.Differentiate("x")); // (2*x + 3)
 Console.WriteLine(expr.ToLaTeX());        // (x^{2} + 3 \cdot x) - 7
 ```
 
