@@ -21,7 +21,8 @@ dotnet add package MarcusMedina.Maths.Algebra
 
 ## Pages
 - [[Getting Started]]
-- [[API Reference]]
+- [[API Overview]]
+- [[Advanced Usage]]
 - [[Equation Solver]]
 - [[Migration from FluentBuilders.Algebra]]
 

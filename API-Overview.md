@@ -1,4 +1,4 @@
-# API Reference
+# API Overview
 
 ## `Algebra` — entry points
 

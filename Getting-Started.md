@@ -62,5 +62,5 @@ Console.WriteLine(expr.ToLaTeX());  // (x + 1)^{2}
 
 ```csharp
 var theta = Algebra.Var("theta");
-var expr  = theta.Sin();  // sin(theta) — see the API Reference for math-function extensions
+var expr  = theta.Sin();  // sin(theta) — see the API Overview for math-function extensions
 ```
